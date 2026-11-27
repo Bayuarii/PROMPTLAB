@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+@theme{
+    /* BRAND COLORS */
+    --color-primary: #FB9E3A;
+    --color-primary-dark: #E6521F;
+    --color-primary-light: #FCEF91;
+
+    /* ACCENT */
+    --color-accent: #EA2F14;
+
+    /* NEUTRAL UI */
+    --color-surface: #FFFFFF;
+    --color-background: #F8F8F8;
+
+    /* TEXT */
+    --color-text-primary:#0000;
+    --color-text-secondary: #6B7280;
+
+    /* BORDER */
+    --color-border: #E5E7EB;
+}

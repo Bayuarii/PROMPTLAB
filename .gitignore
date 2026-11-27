@@ -1,0 +1,26 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+auth.json
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+public/build/
+public/hot
+
+# Local databases & logs
+*.sqlite
+*.sqlite3
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
